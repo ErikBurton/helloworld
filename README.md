@@ -6,9 +6,7 @@ It contains one script that prints Hello, World!.
 
 Purpose: confirm Python + VS Code work locally and practice commit → push → PR on GitHub.
 
-{Provide a link to your YouTube demonstration.  It should be a one minute demo of the software running and a walkthrough of the code.}
-
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/O13VRP99QMk)
 
 # Development Environment
 
